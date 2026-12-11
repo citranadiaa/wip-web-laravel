@@ -139,6 +139,6 @@ class ProductController extends Controller
                 'isRemoteEnabled' => false,
             ]);
 
-        return $pdf->stream('laporan-produk-wipack.pdf');
+        return $pdf->download('laporan-produk-wipack.pdf');
     }
 }
